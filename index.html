@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denis — Full Stack Developer & Designer</title>
+  <meta name="description" content="Portfolio Denis - Full Stack Developer spesialis React, Node.js, dan UI/UX Design" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">D</span>
+        <span class="logo-text">Denis</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Available for freelance
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight">Denis</span>
+            <br />
+            <span class="typewriter">Full Stack Developer</span>
+          </h1>
+          <p class="hero-subtitle">
+            Saya membangun aplikasi web modern yang cepat, responsif, dan user-friendly. 
+            Spesialisasi di React, Node.js, dan UI/UX Design.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-rocket"></i> Lihat Project
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-envelope"></i> Hubungi Saya
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">Years Exp</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">30+</span>
+              <span class="stat-label">Clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="profile-container">
+            <div class="profile-ring"></div>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="Denis Profile" class="profile-img" />
+            <div class="floating-card card-1">
+              <i class="fas fa-code"></i>
+              <span>Clean Code</span>
+            </div>
+            <div class="floating-card card-2">
+              <i class="fas fa-paint-brush"></i>
+              <span>UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Passionate Developer & Designer</h2>
+        <p class="section-subtitle">Mengubah ide kompleks menjadi solusi digital yang elegan</p>
+      </div>
+      <div class="about-content">
+        <div class="about-image">
+          <div class="about-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=700&fit=crop" alt="Working" />
+            <div class="experience-badge">
+              <span class="exp-number">5+</span>
+              <span class="exp-text">Years<br/>Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>Saya membantu bisnis tumbuh melalui teknologi</h3>
+          <p>
+            Dengan pengalaman lebih dari 5 tahun di industri tech, saya telah membantu 
+            berbagai startup dan perusahaan membangun produk digital yang scalable dan user-friendly.
+          </p>
+          <p>
+            Saya percaya bahwa teknologi yang baik adalah yang tidak terlihat — 
+            bekerja seamless di belakang layar sambil memberikan pengalaman terbaik untuk user.
+          </p>
+          <div class="about-features">
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Problem Solver</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Detail Oriented</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Fast Learner</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Team Player</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Mari Berkolaborasi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">Tech Stack & Expertise</h2>
+        <p class="section-subtitle">Tools dan teknologi yang saya gunakan sehari-hari</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card" data-skill="95">
+          <div class="skill-icon">
+            <i class="fab fa-react"></i>
+          </div>
+          <h3>React & Next.js</h3>
+          <p>Frontend development dengan React ecosystem term Redux, Zustand, dan Next.js</p>
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+          <span class="skill-percent">95%</span>
+        </div>
+        <div class="skill-card" data-skill="90">
+          <div class="skill-icon">
+            <i class="fab fa-node"></i>
+          </div>
+          <h3>Node.js & Express</h3>
+          <p>Backend API development, RESTful services, dan real-time applications</p>
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="skill-card" data-skill="85">
+          <div class="skill-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>Database</h3>
+          <p>MongoDB, PostgreSQL, Redis, dan database design & optimization</p>
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+          <span class="skill-percent">85%</span>
+        </div>
+        <div class="skill-card" data-skill="88">
+          <div class="skill-icon">
+            <i class="fab fa-figma"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Figma, Adobe XD, prototyping, dan design systems</p>
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+          <span class="skill-percent">88%</span>
+        </div>
+        <div class="skill-card" data-skill="82">
+          <div class="skill-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>React Native</h3>
+          <p>Cross-platform mobile app development untuk iOS & Android</p>
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+          <span class="skill-percent">82%</span>
+        </div>
+        <div class="skill-card" data-skill="80">
+          <div class="skill-icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <h3>Cloud & DevOps</h3>
+          <p>AWS, Docker, CI/CD pipelines, dan deployment automation</p>
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Beberapa project terbaik yang saya kerjakan</p>
+      </div>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web App</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="design">UI/UX</button>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Crypto Tracker" />
+            <div class="project-overlay">
+              <a href="https://cryptopulse.github.io/crypto-tracker/" target="_blank" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="#" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">API</span>
+              <span class="tag">Chart.js</span>
+            </div>
+            <h3>CryptoPulse Tracker</h3>
+            <p>Dashboard real-time cryptocurrency dengan data dari CoinGecko API, grafik interaktif, dan tema gelap/terang.</p>
+          </div>
+        </article>
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="E-Commerce" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Stripe</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <h3>ShopMaster Pro</h3>
+            <p>Platform e-commerce lengkap dengan payment gateway, inventory management, dan dashboard analytics.</p>
+          </div>
+        </article>
+        <article class="project-card" data-category="mobile">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Mobile App" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">React Native</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Maps</span>
+            </div>
+            <h3>TravelGo App</h3>
+            <p>Aplikasi travel dengan booking system, itinerary planner, dan real-time location tracking.</p>
+          </div>
+        </article>
+        <article class="project-card" data-category="design">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=600&h=400&fit=crop" alt="UI Design" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link"><i class="fab fa-dribbble"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Prototype</span>
+              <span class="tag">Design System</span>
+            </div>
+            <h3>Fintech Dashboard</h3>
+            <p>Complete design system untuk aplikasi fintech dengan 50+ components dan responsive layouts.</p>
+          </div>
+        </article>
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Analytics" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">D3.js</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <h3>Analytics Pro</h3>
+            <p>Business intelligence dashboard dengan data visualization, reports, dan export capabilities.</p>
+          </div>
+        </article>
+        <article class="project-card" data-category="mobile">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1555421689-d68471e189f2?w=600&h=400&fit=crop" alt="Fitness App" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Health API</span>
+              <span class="tag">AI</span>
+            </div>
+            <h3>FitLife AI</h3>
+            <p>Personal trainer app dengan AI-powered workout recommendations dan nutrition tracking.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Punya project idea? Mari diskusikan!</p>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Email</h3>
+            <p>denis@example.com</p>
+            <a href="mailto:denis@example.com">Send message →</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <h3>WhatsApp</h3>
+            <p>+62 812 3456 7890</p>
+            <a href="https://wa.me/6281234567890" target="_blank">Chat now →</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3>Location</h3>
+            <p>Jakarta, Indonesia</p>
+            <span>Open for remote</span>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder="Subject" />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">D</span>
+          <span>Denis</span>
+        </div>
+        <p class="footer-text">© 2026 Denis. Built with passion & coffee ☕</p>
+        <button class="btn-top" onclick="scrollToTop()">
+          <i class="fas fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
