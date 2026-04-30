@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const subject = `Portfolio Contact from ${name}`;
     const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0AMessage:%0D%0A${message}`;
     
-    window.location.href = `mailto:denis@example.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+    window.location.href = `mailto:joytruew@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
     
     // Show success message
     const btn = contactForm.querySelector('button[type="submit"]');
